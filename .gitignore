@@ -1,0 +1,6 @@
+stockfish.exe
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
