@@ -29,12 +29,6 @@
 
 </div>
 
-## 📸 Screenshots
-
-### Chess board — OpenCV computer-vision debug overlay
-
-![Chess board](screenshots/board_debug.png)
-
 ## 🧩 ASTRION — Chess Vision (Python overlay)
 
 This project combines the **official Stockfish** engine (C++) with an **original
