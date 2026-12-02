@@ -29,6 +29,23 @@
 
 </div>
 
+## 📸 Screenshots
+
+### Chess board — OpenCV computer-vision debug overlay
+
+![Chess board](screenshots/board_debug.png)
+
+## 🧩 ASTRION — Chess Vision (Python overlay)
+
+This project combines the **official Stockfish** engine (C++) with an **original
+Python overlay** (`scripts.py`) that:
+
+- captures the chessboard region from the screen via `mss`,
+- recognizes pieces via OpenCV computer vision (`cv2.matchTemplate` + normalized masks),
+- computes moves via Stockfish (UCI) or built-in opening strategies.
+
+**Languages:** Python 3 (overlay) · C++ (Stockfish engine)
+
 ## Overview
 
 [Stockfish][website-link] is a **free and strong UCI chess engine** derived from
